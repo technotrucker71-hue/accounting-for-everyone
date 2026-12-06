@@ -1,0 +1,9 @@
+     "This program is designed to help people set up their own accounting system
+for personal, family, or small business use.  It requires a basic understanding of the double entry bookkeeping rules (If you are unsure of how to make an entry, AI can give you sound suggestions of what to do).  By selecting Tools, macros, organize macros, then basic, a BASIC Macros menu will pop up.  Be sure to:
+     1. Select JournalMaker.ods,
+     2. Standard,
+     3. Before. (If this is your first time using the journal)
+The very first time you run the journal, select SetupJournal on the right side, then Run at the bottom right.  You will get a message that the journal is ready.
+
+     When the menu is ready, follow the same procedure above, but the second time and thereafter, select NewRecord and Run.  Enter all the transactions you wish.  When finished, Then you will want to Post the transactions.
+     When Posting:  Do steps 1 and 2 above.  This time select JournalModule for step 3.  Then you will choose PostJournalEntries on the right side of the menu, then Run.  It will take a few flashing screens until you get the done posting message.  In the files, the line number from the journal is posted in the file, and a "posted" note is entered on that line in the journal.  Remember to save all your journal and all the files.
